@@ -2,8 +2,8 @@ class Shortener < Formula
   desc "Simple URL shortener"
   homepage "https://github.com/ZhongRuoyu/shortener"
   url "https://github.com/ZhongRuoyu/shortener.git",
-      tag:      "v0.2.1",
-      revision: "e22b1590e5ac115d76c84c428c39b35ce19ceaf6"
+      tag:      "v0.2.2",
+      revision: "c9e70f4042941a66c52c836bdebc17931d500116"
   license "MIT"
   head "https://github.com/ZhongRuoyu/shortener.git", branch: "main"
 
