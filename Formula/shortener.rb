@@ -2,18 +2,19 @@ class Shortener < Formula
   desc "Simple URL shortener"
   homepage "https://github.com/ZhongRuoyu/shortener"
   url "https://github.com/ZhongRuoyu/shortener.git",
-      tag:      "v0.2.1",
-      revision: "e22b1590e5ac115d76c84c428c39b35ce19ceaf6"
+      tag:      "v0.2.2",
+      revision: "c9e70f4042941a66c52c836bdebc17931d500116"
   license "MIT"
   head "https://github.com/ZhongRuoyu/shortener.git", branch: "main"
 
   bottle do
     root_url "https://ghcr.io/v2/zhongruoyu/zhongruoyu-homebrew-tap"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8ddf7cef52d0e699689edaaa07df5ab49ad20cfb215ff78cd80c9969cd8fd855"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ffd68c7a1cc86e91891d1b03fe474fdcfbae8b285ea4b36e556498ff7ea7b536"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9f707b26e4d77d1454986cb6a6d86694acaac4861a04d8a5428538f943c4e3c8"
-    sha256 cellar: :any,                 arm64_linux:       "4ab44dc565833023e9172093cb91e6dc4a62764739505467d1099b77ff058634"
-    sha256 cellar: :any,                 x86_64_linux:      "26adacb4f37c24fa3e0d0c61acc2a077164cbe352dc5b536357dc6ad736bae01"
+    manifest_sha256 "a89f4d67993576ee3685c5ed5f3d788a4b4010539216e606943278409e354f8f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2049b2482f2bf3dfb0b59c41c07ddcc5467af57b20a8d40f19b099775f0f3130"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0913beff7ae8fa10a3e575e8294def33c97f595d6f4be6bcd690bbfa1d1543ce"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f31b3c8df3c4868c3ce71ff520e8d81d12c52d3a49d4b62e964065130222b0c6"
+    sha256 cellar: :any,                 arm64_linux:       "920470a28e92b47720b50df9559dd512fad2f0234d2cbd206a91e9e6f5f13895"
+    sha256 cellar: :any,                 x86_64_linux:      "92c191f0eace9d06437f7481974b3356d1daca70572a478d7426f8552c292e96"
   end
 
   depends_on "rust" => :build
